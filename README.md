@@ -3,6 +3,8 @@
 > A production-ready AI Technical Solutions Consultant ecosystem for the **Brilliant Directories** platform that automates customer service inquiries and transforms client meeting transcripts into structured project proposals and estimates using a RAG-powered backend.
 
 ---
+### 🚀 Live Demo
+[Click here to view the live project](https://ai-tech-consultant-nu.vercel.app)
 
 ## 🌐 Live Cloud Deployments (Evaluator Quick Access)
 
