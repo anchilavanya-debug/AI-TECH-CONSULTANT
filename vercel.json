@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/brain/:path*",
+      "destination": "https://task1-knowledge-brain-6y2f.onrender.com/:path*"
+    },
+    {
+      "source": "/api/inbox/:path*",
+      "destination": "https://task2-inbox-agent-6y2f.onrender.com/api/:path*"
+    },
+    {
+      "source": "/api/scope/:path*",
+      "destination": "https://task3-meeting-to-scope-6y2f.onrender.com/api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
